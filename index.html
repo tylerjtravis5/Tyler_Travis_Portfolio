@@ -241,15 +241,15 @@
             <!-- Image Container -->
             <div class="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-100 border border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center text-center">
               <img
-                src="headshot.jpeg"
+                src="headshot.jpg"
                 alt="Tyler Travis — Materials Science & Engineering Undergraduate"
-                class="w-full h-full object-cover"
+                class="w-full h-full object-cover object-top"
                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
               />
               <!-- Subtle Fallback Badge if local file is missing -->
               <div class="hidden p-5 flex flex-col items-center justify-center space-y-2">
                 <div class="w-12 h-12 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center text-aerospace-steel font-display font-bold text-sm">TT</div>
-                <span class="font-mono text-xs text-slate-500">headshot.jpeg</span>
+                <span class="font-mono text-xs text-slate-500">headshot.jpg</span>
               </div>
             </div>
 
@@ -293,12 +293,12 @@
         
         <!-- Project 1: Highlander Space Program -->
         <article data-category="aerospace" class="project-card tech-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col">
-          <!-- Rocket Airframe Image -->
-          <div class="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center overflow-hidden">
+          <!-- Rocket Airframe CAD Image (object-contain so full vertical assembly is visible) -->
+          <div class="relative aspect-16/10 w-full bg-white border-b border-slate-200 flex flex-col items-center justify-center overflow-hidden p-3">
             <img
               src="rocket.jpeg"
-              alt="Highlander Space Program Liquid-Propellant Rocket Airframe"
-              class="w-full h-full object-cover"
+              alt="Highlander Space Program Liquid-Propellant Rocket Airframe CAD Assembly"
+              class="w-full h-full object-contain"
               onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
             />
             <div class="hidden p-6 text-center space-y-1.5">
@@ -345,7 +345,7 @@
             <img
               src="drone.jpeg"
               alt="Drone-Mounted Water Quality Sensor System"
-              class="w-full h-full object-cover"
+              class="w-full h-full object-cover object-center"
               onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
             />
             <div class="hidden p-6 text-center space-y-1.5">
@@ -417,18 +417,18 @@
             <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               <div class="flex items-center gap-2 text-xs font-mono text-slate-700 bg-white border border-slate-200/80 rounded-lg px-3 py-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-aerospace-steel"></span> Tensile &amp; Compressive Testing
-              </div>
-              <div class="flex items-center gap-2 text-xs font-mono text-slate-700 bg-white border border-slate-200/80 rounded-lg px-3 py-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-aerospace-steel"></span> Cold Working &amp; Heat Treatment
-              </div>
-              <div class="flex items-center gap-2 text-xs font-mono text-slate-700 bg-white border border-slate-200/80 rounded-lg px-3 py-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-aerospace-steel"></span> Sputter Deposition
-              </div>
-              <div class="flex items-center gap-2 text-xs font-mono text-slate-700 bg-white border border-slate-200/80 rounded-lg px-3 py-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-aerospace-steel"></span> Chemical Etching &amp; Metallography
-              </div>
-              <div class="flex items-center gap-2 text-xs font-mono text-slate-700 bg-white border border-slate-200/80 rounded-lg px-3 py-2 sm:col-span-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-aerospace-steel"></span> Multi-Material 3D Printing &amp; Additive Prototyping
+          <!-- General Materials Laboratory Image (Instron 5969 Tensile Testing Frame) -->
+          <div class="mt-6 pt-5 border-t border-slate-200/80">
+            <div class="relative aspect-16/9 w-full rounded-xl bg-white border border-slate-200 blueprint-grid-fine overflow-hidden flex items-center justify-center">
+              <img
+                src="lab.jpg"
+                alt="UCR General Materials Laboratory — Instron 5969 Tensile Testing Frame"
+                class="w-full h-full object-cover object-center"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden p-4 text-center space-y-1">
+                <div class="font-mono text-xs font-semibold text-aerospace-steel">FIG 03 // MATERIALS CHARACTERIZATION</div>
+                <div class="font-mono text-xs text-slate-500">lab.jpg</div>
               </div>
             </div>
           </div>
