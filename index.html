@@ -187,16 +187,19 @@
           <!-- Key Highlights Metrics Strip -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
             <div class="bg-white border border-slate-200 rounded-xl p-3.5">
-              <div class="font-mono text-xs text-slate-500 uppercase">Certification</div>
-              <div class="font-display font-bold text-aerospace-navy text-base mt-0.5">CSWA Certified</div>
-            </div>
-            <div class="bg-white border border-slate-200 rounded-xl p-3.5">
               <div class="font-mono text-xs text-slate-500 uppercase">Rocketry Team</div>
               <div class="font-display font-bold text-aerospace-navy text-base mt-0.5">Highlander Space Program - Airframe</div>
+              <div class="text-xs text-slate-500 mt-0.5">Liquid-propellant rocket design &amp; FAR-OUT competition</div>
             </div>
             <div class="bg-white border border-slate-200 rounded-xl p-3.5">
               <div class="font-mono text-xs text-slate-500 uppercase">Leadership</div>
               <div class="font-display font-bold text-aerospace-navy text-base mt-0.5">Led Teams up to 40</div>
+              <div class="text-xs text-slate-500 mt-0.5">Operational leadership, scheduling, &amp; workflow optimization</div>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-xl p-3.5">
+              <div class="font-mono text-xs text-slate-500 uppercase">Specialization</div>
+              <div class="font-display font-bold text-aerospace-navy text-base mt-0.5">Composites Manufacturing</div>
+              <div class="text-xs text-slate-500 mt-0.5">CSWA certified CAD, metallurgy, &amp; materials characterization</div>
             </div>
           </div>
 
@@ -227,32 +230,32 @@
             <!-- Image Preview Container -->
             <div class="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-100 border-2 border-dashed border-slate-300 blueprint-grid-fine flex flex-col items-center justify-center text-center p-5 group">
               <img id="preview-headshot" src="" alt="Tyler Travis Professional Headshot" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
-              
-              <!-- Placeholder State -->
-              <div id="placeholder-headshot" class="flex flex-col items-center justify-center space-y-3">
-                <div class="w-16 h-16 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center text-aerospace-steel">
-                  <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                  </svg>
-                </div>
-                <div>
-                  <p class="font-display font-semibold text-sm text-aerospace-navy">Recommended Photo: Professional Headshot</p>
-                  <p class="text-xs text-slate-500 mt-1 max-w-[220px] mx-auto">Clean portrait in business casual or lab/aerospace team attire.</p>
-                </div>
-              </div>
-
-              <!-- Upload Overlay Button -->
-              <label for="upload-headshot" class="no-print z-20 mt-3 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-aerospace-navy/90 hover:bg-aerospace-steel text-white font-mono text-xs font-medium cursor-pointer shadow-sm transition-all">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
-                <span id="btn-text-headshot">Preview Your Photo</span>
-              </label>
-              <input id="upload-headshot" type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'preview-headshot', 'placeholder-headshot', 'btn-text-headshot', 'reset-headshot')" />
+        <!-- Right Column: Candidate Portrait Card -->
+        <div class="lg:col-span-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+            <div class="flex items-center justify-between mb-2.5">
+              <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-aerospace-steel">FIG 00 // CANDIDATE PROFILE</span>
+              <span class="font-mono text-[11px] text-slate-400">UCR MSE</span>
             </div>
 
-            <!-- Reset button shown after upload -->
+            <!-- Image Container -->
+            <div class="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-100 border border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center text-center">
+              <img
+                src="headshot.jpeg"
+                alt="Tyler Travis — Materials Science & Engineering Undergraduate"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <!-- Subtle Fallback Badge if local file is missing -->
+              <div class="hidden p-5 flex flex-col items-center justify-center space-y-2">
+                <div class="w-12 h-12 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center text-aerospace-steel font-display font-bold text-sm">TT</div>
+                <span class="font-mono text-xs text-slate-500">headshot.jpeg</span>
+              </div>
+            </div>
+
             <div class="mt-2.5 flex items-center justify-between text-xs text-slate-500 font-mono">
-              <span>Local browser preview only</span>
-              <button id="reset-headshot" type="button" onclick="resetImageUpload('upload-headshot', 'preview-headshot', 'placeholder-headshot', 'btn-text-headshot', 'reset-headshot')" class="hidden text-rose-600 hover:underline no-print">Reset</button>
+              <span>Tyler Travis</span>
+              <span class="text-aerospace-steel">B.S. MSE Candidate</span>
             </div>
           </div>
         </div>
@@ -290,32 +293,18 @@
         
         <!-- Project 1: Highlander Space Program -->
         <article data-category="aerospace" class="project-card tech-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col">
-          <!-- Recommended Image Slot with Live Uploader -->
-          <div class="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center p-6 text-center overflow-hidden">
-            <img id="preview-proj1" src="" alt="Highlander Space Program Rocket Airframe" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
-            
-            <div id="placeholder-proj1" class="max-w-sm space-y-2.5">
-              <div class="w-12 h-12 mx-auto rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-aerospace-steel">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
-                </svg>
-              </div>
-              <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-aerospace-steel">Recommended Image Slot</div>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                <strong>Recommended:</strong> CAD assembly render of the rocket airframe or team manufacturing/launch site photo.
-              </p>
+          <!-- Rocket Airframe Image -->
+          <div class="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center overflow-hidden">
+            <img
+              src="rocket.jpeg"
+              alt="Highlander Space Program Liquid-Propellant Rocket Airframe"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden p-6 text-center space-y-1.5">
+              <div class="font-mono text-xs font-semibold text-aerospace-steel">FIG 01 // AIRFRAME HARDWARE</div>
+              <div class="font-mono text-xs text-slate-500">rocket.jpeg</div>
             </div>
-
-            <div class="z-20 mt-4 flex items-center gap-2 no-print">
-              <label for="upload-proj1" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-aerospace-navy/90 hover:bg-aerospace-steel text-white font-mono text-xs font-medium cursor-pointer shadow-sm transition-all">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
-                <span id="btn-text-proj1">Preview Your Photo</span>
-              </label>
-              <button id="reset-proj1" type="button" onclick="resetImageUpload('upload-proj1', 'preview-proj1', 'placeholder-proj1', 'btn-text-proj1', 'reset-proj1')" class="hidden px-2.5 py-2 rounded-lg bg-white/90 text-rose-600 font-mono text-xs font-medium border border-slate-200 hover:bg-rose-50">
-                Reset
-              </button>
-            </div>
-            <input id="upload-proj1" type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'preview-proj1', 'placeholder-proj1', 'btn-text-proj1', 'reset-proj1')" />
           </div>
 
           <!-- Project Body -->
@@ -342,41 +331,27 @@
             <!-- Tags -->
             <div class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap gap-2">
               <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">Onshape CAD</span>
-              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">OpenRocket</span>
               <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">Composites Manufacturing</span>
-              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">GD&amp;T</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">OpenRocket</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">Aerospace Structures</span>
             </div>
           </div>
         </article>
 
         <!-- Project 2: Drone-Mounted Water Quality Sensor System -->
         <article data-category="research" class="project-card tech-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col">
-          <!-- Recommended Image Slot with Live Uploader -->
-          <div class="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center p-6 text-center overflow-hidden">
-            <img id="preview-proj2" src="" alt="Drone-Mounted Water Quality Sensor System" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
-            
-            <div id="placeholder-proj2" class="max-w-sm space-y-2.5">
-              <div class="w-12 h-12 mx-auto rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-aerospace-steel">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
-                </svg>
-              </div>
-              <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-aerospace-steel">Recommended Image Slot</div>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                <strong>Recommended:</strong> Photo of the drone prototype with mounted sensor payload or field testing setup.
-              </p>
+          <!-- Drone Sensor Image -->
+          <div class="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 blueprint-grid-fine flex flex-col items-center justify-center overflow-hidden">
+            <img
+              src="drone.jpeg"
+              alt="Drone-Mounted Water Quality Sensor System"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden p-6 text-center space-y-1.5">
+              <div class="font-mono text-xs font-semibold text-aerospace-steel">FIG 02 // SENSOR PAYLOAD</div>
+              <div class="font-mono text-xs text-slate-500">drone.jpeg</div>
             </div>
-
-            <div class="z-20 mt-4 flex items-center gap-2 no-print">
-              <label for="upload-proj2" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-aerospace-navy/90 hover:bg-aerospace-steel text-white font-mono text-xs font-medium cursor-pointer shadow-sm transition-all">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
-                <span id="btn-text-proj2">Preview Your Photo</span>
-              </label>
-              <button id="reset-proj2" type="button" onclick="resetImageUpload('upload-proj2', 'preview-proj2', 'placeholder-proj2', 'btn-text-proj2', 'reset-proj2')" class="hidden px-2.5 py-2 rounded-lg bg-white/90 text-rose-600 font-mono text-xs font-medium border border-slate-200 hover:bg-rose-50">
-                Reset
-              </button>
-            </div>
-            <input id="upload-proj2" type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'preview-proj2', 'placeholder-proj2', 'btn-text-proj2', 'reset-proj2')" />
           </div>
 
           <!-- Project Body -->
@@ -466,23 +441,23 @@
               <div id="placeholder-lab" class="flex items-start gap-3">
                 <div class="w-10 h-10 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-aerospace-steel shrink-0 mt-0.5">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
-                </div>
-                <div>
-                  <div class="font-mono text-[11px] font-semibold uppercase text-aerospace-steel">Recommended Image</div>
-                  <p class="text-xs text-slate-600 mt-0.5">Microscopy image, stress-strain test setup, or 3D-printed/heat-treated lab sample.</p>
-                </div>
+          <!-- General Materials Laboratory Image -->
+          <div class="mt-6 pt-5 border-t border-slate-200/80">
+            <div class="relative aspect-16/9 w-full rounded-xl bg-white border border-slate-200 blueprint-grid-fine overflow-hidden flex items-center justify-center">
+              <img
+                src="lab.jpeg"
+                alt="UCR General Materials Laboratory Testing and Characterization"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden p-4 text-center space-y-1">
+                <div class="font-mono text-xs font-semibold text-aerospace-steel">FIG 03 // MATERIALS CHARACTERIZATION</div>
+                <div class="font-mono text-xs text-slate-500">lab.jpeg</div>
               </div>
-
-              <div class="flex items-center gap-2 shrink-0 no-print">
-                <label for="upload-lab" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-aerospace-navy hover:bg-aerospace-steel text-white font-mono text-xs font-medium cursor-pointer transition-colors">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
-                  <span id="btn-text-lab">Preview Photo</span>
-                </label>
-                <button id="reset-lab" type="button" onclick="resetImageUpload('upload-lab', 'preview-lab', 'placeholder-lab', 'btn-text-lab', 'reset-lab')" class="hidden px-2 py-2 rounded-lg text-rose-600 font-mono text-xs hover:bg-rose-50">
-                  Reset
-                </button>
-              </div>
-              <input id="upload-lab" type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'preview-lab', 'placeholder-lab', 'btn-text-lab', 'reset-lab')" />
+            </div>
+            <div class="mt-2 flex items-center justify-between font-mono text-[11px] text-slate-500">
+              <span>FIG 03 // MSE002L–004L EXPERIMENTAL TESTING</span>
+              <span>UCR LAB</span>
             </div>
           </div>
         </div>
@@ -918,63 +893,7 @@
       });
     });
 
-    // 3. Client-Side Image Preview Uploader for Recommended Photo Slots
-    function handleImageUpload(event, previewId, placeholderId, btnTextId, resetBtnId) {
-      try {
-        const file = event.target.files[0];
-        if (!file) return;
-
-        const reader = new FileReader();
-        reader.onload = function(e) {
-          const previewEl = document.getElementById(previewId);
-          const placeholderEl = document.getElementById(placeholderId);
-          const btnTextEl = document.getElementById(btnTextId);
-          const resetBtnEl = document.getElementById(resetBtnId);
-
-          if (previewEl) {
-            previewEl.src = e.target.result;
-            previewEl.classList.remove('hidden');
-          }
-          if (placeholderEl) {
-            placeholderEl.classList.add('opacity-0');
-          }
-          if (btnTextEl) {
-            btnTextEl.textContent = 'Change Photo';
-          }
-          if (resetBtnEl) {
-            resetBtnEl.classList.remove('hidden');
-          }
-        };
-        reader.readAsDataURL(file);
-      } catch (err) {
-        console.error('Image preview error:', err);
-      }
-    }
-
-    function resetImageUpload(inputId, previewId, placeholderId, btnTextId, resetBtnId) {
-      const inputEl = document.getElementById(inputId);
-      const previewEl = document.getElementById(previewId);
-      const placeholderEl = document.getElementById(placeholderId);
-      const btnTextEl = document.getElementById(btnTextId);
-      const resetBtnEl = document.getElementById(resetBtnId);
-
-      if (inputEl) inputEl.value = '';
-      if (previewEl) {
-        previewEl.src = '';
-        previewEl.classList.add('hidden');
-      }
-      if (placeholderEl) {
-        placeholderEl.classList.remove('opacity-0');
-      }
-      if (btnTextEl) {
-        btnTextEl.textContent = inputId === 'upload-lab' ? 'Preview Photo' : 'Preview Your Photo';
-      }
-      if (resetBtnEl) {
-        resetBtnEl.classList.add('hidden');
-      }
-    }
-
-    // 4. One-Click Copy Email (Using execCommand fallback for iframe compatibility)
+    // 3. One-Click Copy Email (Using execCommand fallback for iframe compatibility)
     function copyEmail() {
       const email = 'ttrav001@ucr.edu';
       const btn = document.getElementById('copy-email-btn');
